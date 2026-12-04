@@ -122,10 +122,10 @@ Abierto a colaboraciones, prácticas y proyectos donde el backend tenga peso rea
 ## Actividad reciente
 
 <!-- ACTIVIDAD:INICIO -->
-- [webs](https://github.com/jeironpro/webs) · pull request #216 fusionado · 3 dic
-- [webs](https://github.com/jeironpro/webs) · push en `main` · 2 dic
-- [webs](https://github.com/jeironpro/webs) · rama `feat/guia-progreso-misiones` · 2 dic
-- [jeironpro](https://github.com/jeironpro/jeironpro) · repositorio actualizado · 2 dic
+- [webs](https://github.com/jeironpro/webs) · push en `main` · 3 dic
+- [webs](https://github.com/jeironpro/webs) · rama `feat/guia-misiones-completas` · 2 dic
+- [webs](https://github.com/jeironpro/webs) · pull request #217 fusionado · 3 dic
+- [jeironpro](https://github.com/jeironpro/jeironpro) · repositorio actualizado · 3 dic
 - [portfolio](https://github.com/jeironpro/portfolio) · repositorio actualizado · 30 oct
 <!-- ACTIVIDAD:FIN -->
 
