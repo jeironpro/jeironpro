@@ -122,10 +122,10 @@ Abierto a colaboraciones, prácticas y proyectos donde el backend tenga peso rea
 ## Actividad reciente
 
 <!-- ACTIVIDAD:INICIO -->
-- [webs](https://github.com/jeironpro/webs) · pull request #228 fusionado · 12 dic
-- [webs](https://github.com/jeironpro/webs) · push en `main` · 11 dic
-- [webs](https://github.com/jeironpro/webs) · rama `feat/query-lab` · 11 dic
-- [jeironpro](https://github.com/jeironpro/jeironpro) · repositorio actualizado · 11 dic
+- [webs](https://github.com/jeironpro/webs) · push en `main` · 13 dic
+- [webs](https://github.com/jeironpro/webs) · pull request #244 fusionado · 13 dic
+- [webs](https://github.com/jeironpro/webs) · rama `feat/test-humo-jsdom` · 12 dic
+- [jeironpro](https://github.com/jeironpro/jeironpro) · repositorio actualizado · 12 dic
 - [portfolio](https://github.com/jeironpro/portfolio) · repositorio actualizado · 30 oct
 <!-- ACTIVIDAD:FIN -->
 
