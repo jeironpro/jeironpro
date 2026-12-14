@@ -10,7 +10,7 @@
   <p><strong>Backend developer en formación · Python · APIs REST · Bases de datos</strong></p>
   <p>Construyo software mantenible: código claro, APIs documentadas y proyectos que llegan a producción.</p>
   <!-- CIFRAS:INICIO -->
-  <p><strong>10</strong> repositorios públicos &nbsp;·&nbsp; <strong>2</strong> paquetes en PyPI &nbsp;·&nbsp; <strong>74</strong> sitios desplegados</p>
+  <p><strong>10</strong> repositorios públicos &nbsp;·&nbsp; <strong>2</strong> paquetes en PyPI &nbsp;·&nbsp; <strong>78</strong> sitios desplegados</p>
   <!-- CIFRAS:FIN -->
   <p>
     <a href="#proyectos-destacados"><img src="https://img.shields.io/badge/Ver%20proyectos-238636?style=for-the-badge&labelColor=0D1117&logo=github&logoColor=white" alt="Proyectos destacados" /></a>
@@ -122,10 +122,10 @@ Abierto a colaboraciones, prácticas y proyectos donde el backend tenga peso rea
 ## Actividad reciente
 
 <!-- ACTIVIDAD:INICIO -->
+- [webs](https://github.com/jeironpro/webs) · rama `feat/motivo-projects` · 14 dic
 - [webs](https://github.com/jeironpro/webs) · push en `main` · 13 dic
-- [webs](https://github.com/jeironpro/webs) · pull request #244 fusionado · 13 dic
-- [webs](https://github.com/jeironpro/webs) · rama `feat/test-humo-jsdom` · 12 dic
-- [jeironpro](https://github.com/jeironpro/jeironpro) · repositorio actualizado · 12 dic
+- [webs](https://github.com/jeironpro/webs) · pull request #257 fusionado · 14 dic
+- [jeironpro](https://github.com/jeironpro/jeironpro) · repositorio actualizado · 13 dic
 - [portfolio](https://github.com/jeironpro/portfolio) · repositorio actualizado · 30 oct
 <!-- ACTIVIDAD:FIN -->
 
