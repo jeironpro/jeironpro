@@ -125,7 +125,7 @@ Abierto a colaboraciones, prácticas y proyectos donde el backend tenga peso rea
 - [webs](https://github.com/jeironpro/webs) · push en `main` · 15 dic
 - [webs](https://github.com/jeironpro/webs) · rama `fix/accesibilidad-sin-gpu` · 15 dic
 - [webs](https://github.com/jeironpro/webs) · pull request #260 fusionado · 15 dic
-- [jeironpro](https://github.com/jeironpro/jeironpro) · repositorio actualizado · 16 dic
+- [jeironpro](https://github.com/jeironpro/jeironpro) · repositorio actualizado · 17 dic
 - [portfolio](https://github.com/jeironpro/portfolio) · repositorio actualizado · 30 oct
 <!-- ACTIVIDAD:FIN -->
 
