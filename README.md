@@ -122,11 +122,11 @@ Abierto a colaboraciones, prácticas y proyectos donde el backend tenga peso rea
 ## Actividad reciente
 
 <!-- ACTIVIDAD:INICIO -->
+- [histlombia](https://github.com/jeironpro/histlombia) · rama `main` · 19 dic
 - [histlombia](https://github.com/jeironpro/histlombia) · pull request #1 fusionado · 19 dic
 - [webs](https://github.com/jeironpro/webs) · push en `main` · 15 dic
 - [webs](https://github.com/jeironpro/webs) · rama `fix/accesibilidad-sin-gpu` · 15 dic
 - [webs](https://github.com/jeironpro/webs) · pull request #260 fusionado · 15 dic
-- [jeironpro](https://github.com/jeironpro/jeironpro) · repositorio actualizado · 18 dic
 <!-- ACTIVIDAD:FIN -->
 
 <p><sub>Actualizado automáticamente con GitHub Actions.</sub>&nbsp;
