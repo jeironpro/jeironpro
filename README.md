@@ -10,7 +10,7 @@
   <p><strong>Backend developer en formación · Python · APIs REST · Bases de datos</strong></p>
   <p>Construyo software mantenible: código claro, APIs documentadas y proyectos que llegan a producción.</p>
   <!-- CIFRAS:INICIO -->
-  <p><strong>11</strong> repositorios públicos &nbsp;·&nbsp; <strong>2</strong> paquetes en PyPI &nbsp;·&nbsp; <strong>78</strong> sitios desplegados</p>
+  <p><strong>10</strong> repositorios públicos &nbsp;·&nbsp; <strong>2</strong> paquetes en PyPI &nbsp;·&nbsp; <strong>79</strong> sitios desplegados</p>
   <!-- CIFRAS:FIN -->
   <p>
     <a href="#proyectos-destacados"><img src="https://img.shields.io/badge/Ver%20proyectos-238636?style=for-the-badge&labelColor=0D1117&logo=github&logoColor=white" alt="Proyectos destacados" /></a>
@@ -122,11 +122,11 @@ Abierto a colaboraciones, prácticas y proyectos donde el backend tenga peso rea
 ## Actividad reciente
 
 <!-- ACTIVIDAD:INICIO -->
-- [histlombia](https://github.com/jeironpro/histlombia) · rama `main` · 19 dic
-- [histlombia](https://github.com/jeironpro/histlombia) · pull request #1 fusionado · 19 dic
+- [webs](https://github.com/jeironpro/webs) · pull request #261 fusionado · 20 dic
 - [webs](https://github.com/jeironpro/webs) · push en `main` · 15 dic
 - [webs](https://github.com/jeironpro/webs) · rama `fix/accesibilidad-sin-gpu` · 15 dic
-- [webs](https://github.com/jeironpro/webs) · pull request #260 fusionado · 15 dic
+- [jeironpro](https://github.com/jeironpro/jeironpro) · repositorio actualizado · 20 dic
+- [portfolio](https://github.com/jeironpro/portfolio) · repositorio actualizado · 30 oct
 <!-- ACTIVIDAD:FIN -->
 
 <p><sub>Actualizado automáticamente con GitHub Actions.</sub>&nbsp;
