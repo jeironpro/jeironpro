@@ -122,10 +122,10 @@ Abierto a colaboraciones, prácticas y proyectos donde el backend tenga peso rea
 ## Actividad reciente
 
 <!-- ACTIVIDAD:INICIO -->
-- [webs](https://github.com/jeironpro/webs) · rama `diseno-qr-contrasena-cv-musica` · 26 dic
-- [webs](https://github.com/jeironpro/webs) · pull request #271 fusionado · 26 dic
 - [webs](https://github.com/jeironpro/webs) · push en `main` · 26 dic
-- [jeironpro](https://github.com/jeironpro/jeironpro) · repositorio actualizado · 25 dic
+- [webs](https://github.com/jeironpro/webs) · rama `codingbat-enunciados-ingles` · 26 dic
+- [webs](https://github.com/jeironpro/webs) · pull request #274 fusionado · 26 dic
+- [jeironpro](https://github.com/jeironpro/jeironpro) · repositorio actualizado · 26 dic
 - [portfolio](https://github.com/jeironpro/portfolio) · repositorio actualizado · 30 oct
 <!-- ACTIVIDAD:FIN -->
 
