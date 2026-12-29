@@ -125,7 +125,7 @@ Abierto a colaboraciones, prácticas y proyectos donde el backend tenga peso rea
 - [webs](https://github.com/jeironpro/webs) · push en `main` · 26 dic
 - [webs](https://github.com/jeironpro/webs) · rama `diseno-medida-visual` · 26 dic
 - [webs](https://github.com/jeironpro/webs) · pull request #274 fusionado · 26 dic
-- [jeironpro](https://github.com/jeironpro/jeironpro) · repositorio actualizado · 27 dic
+- [jeironpro](https://github.com/jeironpro/jeironpro) · repositorio actualizado · 28 dic
 - [portfolio](https://github.com/jeironpro/portfolio) · repositorio actualizado · 30 oct
 <!-- ACTIVIDAD:FIN -->
 
