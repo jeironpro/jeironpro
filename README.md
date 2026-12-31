@@ -122,10 +122,10 @@ Abierto a colaboraciones, prácticas y proyectos donde el backend tenga peso rea
 ## Actividad reciente
 
 <!-- ACTIVIDAD:INICIO -->
-- [webs](https://github.com/jeironpro/webs) · pull request #276 fusionado · 30 dic
-- [webs](https://github.com/jeironpro/webs) · push en `web-clima-footer-privacidad` · 29 dic
-- [webs](https://github.com/jeironpro/webs) · rama `fix/web-clima-footer-privacidad` · 29 dic
-- [jeironpro](https://github.com/jeironpro/jeironpro) · repositorio actualizado · 29 dic
+- [webs](https://github.com/jeironpro/webs) · rama `feat/rediseno-unificado` · 31 dic
+- [webs](https://github.com/jeironpro/webs) · push en `web-clima-footer-privacidad` · 30 dic
+- [webs](https://github.com/jeironpro/webs) · pull request #283 fusionado · 31 dic
+- [jeironpro](https://github.com/jeironpro/jeironpro) · repositorio actualizado · 30 dic
 - [portfolio](https://github.com/jeironpro/portfolio) · repositorio actualizado · 30 oct
 <!-- ACTIVIDAD:FIN -->
 
